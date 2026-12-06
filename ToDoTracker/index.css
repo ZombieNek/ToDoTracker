@@ -1,0 +1,102 @@
+
+/*слайдеры*/
+.slides-container{
+  height: 100vh;
+  width: 100
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+}
+
+.slide{
+  height: 100vh;
+}
+
+/*Шапка*/
+.head{
+  display: flex;
+  background-image: url('img/head.jpg');
+  background-size: cover;
+  object-fit: contain;
+  width: auto;
+  height: 80vh;
+}
+
+.left-frame{
+    flex: 2;
+    margin-right: 160px;
+    margin-left: 15px;
+}
+
+.right-frame{
+  flex: 1;
+  margin-left: 15px;
+  margin-right: 15px
+}
+
+.text-frame{
+  width: 90%;
+  justify-content: center;
+  margin: auto;
+  margin-top: 15%;
+}
+
+/*абзац на шапке*/
+.first-p{
+  font-size: 23px;
+  text-align: justify;
+  line-height: 1.5;
+  font-family: 'Inter', sans-serif;
+}
+
+.ToDoSpan{
+  color: #dde9dd;
+}
+
+/*регистрация*/
+.registration-frame{
+  display: flex;
+}
+
+.left-registration-frame{
+  flex: 2;
+}
+
+.right-registration-frame{
+  flex: 1;
+}
+
+.cup_coffe{
+  object-fit: cover;
+  height: 100vh;
+}
+
+.top-reg-frame{
+  display: flex;
+  width: 50%;
+}
+
+.low-reg-frame{
+  display: flex;
+  width: 50%;
+}
+
+.left-reg-frame{
+  flex: 1;
+}
+
+.right-reg-frame{
+  flex: 1;
+}
+
+.top-reg-button{
+  display: inline-block;
+  transform: skewX(-20deg); /* Наклоняет бока, верх и низ остаются ровными */
+  background-color: transparent;
+  border: 2px solid #FF7FAA;
+}
+
+.lower-reg-button{
+  display: inline-block;
+  transform: skewX(+20deg); /* Наклоняет бока, верх и низ остаются ровными */
+  border: 2px solid #FF7FAA;
+}
